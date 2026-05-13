@@ -1,0 +1,46 @@
+:root {
+  --bg: #ebe4d5;
+  --panel: #f7f0e3;
+  --paper: #fbf7ef;
+  --ink: #232f2e;
+  --muted: #68736e;
+  --line: #d7ccba;
+  --line-strong: #ad9f89;
+  --accent: #04847b;
+  --shadow: 0 24px 70px rgba(35, 47, 46, 0.12);
+  --body: "Trebuchet MS", "Microsoft YaHei", sans-serif;
+  --display: Georgia, "Times New Roman", "Microsoft YaHei", serif;
+
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(35, 47, 46, 0.04) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(rgba(35, 47, 46, 0.035) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(circle at 18% 8%, rgba(4, 132, 123, 0.12), transparent 28%),
+    var(--bg);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  color: #fffdf8;
+  background: var(--accent);
+}

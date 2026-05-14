@@ -207,7 +207,7 @@ export default function App() {
       <section className="command-panel">
         <div className="brand-block">
           <span className="kicker">Reminder Desk</span>
-          <h1>待办事项提醒工具</h1>
+          <h1>Todo Reminder Tool</h1>
           <p>
             把任务、时间和轻重缓急放在同一个视图里，浏览器打开就能继续今天的节奏。
           </p>
